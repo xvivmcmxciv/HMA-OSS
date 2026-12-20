@@ -2,7 +2,7 @@
 
 MODDIR="${0%/*}"
 PKG=pnc.zofjxpo.szezmufmg
-ACTIVITY=pnc.zofjxpo.szezmufmg.ui.activity.MainActivity
+ACTIVITY=icu.nullptr.hidemyapplist.ui.activity.MainActivity
 APK_FILE="$MODDIR/manager.apk"
 
 # reload module status first (regardless of launch outcome)
