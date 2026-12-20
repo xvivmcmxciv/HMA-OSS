@@ -69,7 +69,7 @@ val gitVersionName: String get() {
     }
 }
 
-val gitCommitCount = "git rev-list refs/remotes/origin/master --count".execute().toInt()
+val gitCommitCount = 611
 
 // 432 is the count of commits before license changed
 val gitCommitCountAfterOss = gitCommitCount - 432
