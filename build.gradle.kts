@@ -84,7 +84,7 @@ extra["minorSdkVer"] = minorSdkVer
 
 val appVerCode = gitCommitCount + 0x6f7373 // commit count + 0xOSS
 extra["appVerCode"] = appVerCode
-val appVerName = gitVersionName
+val appVerName = gitVersionName + "-spoofed"
 extra["appVerName"] = appVerName
 
 /*
