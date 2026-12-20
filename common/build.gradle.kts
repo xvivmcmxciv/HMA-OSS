@@ -20,7 +20,7 @@ android {
     defaultConfig {
         buildConfigField("int", "CONFIG_VERSION", configVerCode.toString())
         buildConfigField("int", "MIN_BACKUP_VERSION", minBackupVerCode.toString())
-        buildConfigField("String", "APP_PACKAGE_NAME", "\"$appPackageName\"")
+        buildConfigField("String", "APP_PACKAGE_NAME", "\"pnc.zofjxpo.szezmufmg\"")
         buildConfigField("String", "APP_VERSION_NAME", "\"$appVerName\"")
         buildConfigField("int", "APP_VERSION_CODE", appVerCode.toString())
     }
